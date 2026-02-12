@@ -38,6 +38,7 @@ class DestinationSearch extends Component {
               className="search-icon"
             />
           </div>
+          
           <ul className="destinations-list">
             {searchResults.map(eachDestination => (
               <DestinationItem

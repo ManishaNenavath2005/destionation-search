@@ -33,7 +33,6 @@
     margin-top: 96px;
   }
 }
-
 .search-input-container {
   display: flex;
   background-color: #f1f5f9;
@@ -44,6 +43,7 @@
   padding-right: 16px;
   margin-left: 15px;
 }
+
 
 .search-input {
   color: #0f172a;
